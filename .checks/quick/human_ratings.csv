@@ -1,0 +1,15 @@
+item,prompt,response,relevance_1_to_5,coherence_1_to_5
+R000,"Write a complete short story in at most 150 words based on this prompt:
+Instead of aging continually like humans, elves age in bursts when they make a decision that irrevocably changes the course of their lives, or when a life experience deeply affects them and changes their perception of themselves and the world.","In the realm of Elvendom, where the skies are painted with hues",,
+R001,"Write a complete short story in at most 150 words based on this prompt:
+Instead of aging continually like humans, elves age in bursts when they make a decision that irrevocably changes the course of their lives, or when a life experience deeply affects them and changes their perception of themselves and the world.","Once upon a time, in a land far, far away, there lived a",,
+R002,"Write a complete short story in at most 150 words based on this prompt:
+A story where the opening sentence is 'And then he died. The end.'","And then he died. The end.
+
+In a small, seaside",,
+R003,"Write a complete short story in at most 150 words based on this prompt:
+A story where the opening sentence is 'And then he died. The end.'","In the quiet town of Ravenswood, where the air was thick with the",,
+R004,"Write a complete short story in at most 150 words based on this prompt:
+A story where the opening sentence is 'And then he died. The end.'",And then he died. The end.,,
+R005,"Write a complete short story in at most 150 words based on this prompt:
+Instead of aging continually like humans, elves age in bursts when they make a decision that irrevocably changes the course of their lives, or when a life experience deeply affects them and changes their perception of themselves and the world.","In a world where elves aged by decision instead of time, every choice had",,

@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "quick_check": true,
+  "config": {
+    "language_models": [
+      {
+        "name": "distilgpt2",
+        "model": "/Users/rocco/Documents/Codex/2026-11-21/h/outputs/nlp-generation-project/.cache/huggingface/hub/models--distilbert--distilgpt2/snapshots/2290a62682d06624634c1f46a6ad5be0f47f38aa",
+        "revision": "main"
+      },
+      {
+        "name": "gpt2",
+        "model": "/Users/rocco/Documents/Codex/2026-11-21/h/outputs/nlp-generation-project/.cache/huggingface/hub/models--openai-community--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e",
+        "revision": "main"
+      }
+    ],
+    "generator": {
+      "name": "smollm2",
+      "model": "/Users/rocco/Documents/Codex/2026-09-06/hi-i-m-preparing-a-course/outputs/exam-generation-project/.cache/smollm2",
+      "revision": "main",
+      "chat": true
+    },
+    "max_new_tokens": 256,
+    "warmups": 10,
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "batch_size": 1,
+  "cpu_threads": 2,
+  "hardware": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "max_new_tokens": 16,
+  "warmups": 1,
+  "document_ids": [
+    "owt-evaluation-7968766",
+    "owt-evaluation-7950159"
+  ],
+  "prompt_ids": [
+    "quest-writing-0159",
+    "quest-writing-0191"
+  ],
+  "data_hashes": {
+    "lm_test.jsonl": "511ed0d756f33df9513b8229f6852443ce74a6c3982dfde79622eec0615dfcfd",
+    "creative_test.jsonl": "3d7f448a9289d4d92204621c0df2b31cbb3dc3fa574a762bdedcc939b738f07c"
+  }
+}

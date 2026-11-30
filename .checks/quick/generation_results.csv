@@ -1,0 +1,4 @@
+method,prompts,seeds,quick_check,seconds,seconds_seed_sd,words,words_seed_sd,repetition,repetition_seed_sd,diversity,hit_token_limit_fraction,empty_outputs,relevance_1_to_5,relevance_1_to_5_rated_count,coherence_1_to_5,coherence_1_to_5_rated_count
+beam,2,1,True,0.7921780415053945,,9.5,,0.0,,,0.5,0,,0,,0
+greedy,2,1,True,0.3094916035042843,,11,,0.0,,,1,0,,0,,0
+nucleus,2,3,True,0.33024159717024304,0.03834044067592177,11.5,2.6457513110645907,0.0,0.0,1.0,0.8333333333333334,0,,0,,0

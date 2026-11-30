@@ -1,0 +1,67 @@
+{
+  "lm": {
+    "dataset": "Skylion007/openwebtext",
+    "source_revision": "79d93d786212f7344586290adb811d4ae6a1762c",
+    "parquet_revision": "433fe0f44ed7894fea29c08b3202aa348ccc6369",
+    "total_documents": 8013769,
+    "source_split": "train",
+    "ordering": "pinned Hugging Face Parquet shard order followed by row order",
+    "training_range": [
+      0,
+      7913769
+    ],
+    "development_range": [
+      7913769,
+      7923769
+    ],
+    "evaluation_range": [
+      7923769,
+      8013769
+    ],
+    "ranges_are": "zero-based, end-exclusive",
+    "holdout_documents": 100000,
+    "count_per_split": 200,
+    "seed": 42,
+    "prompt_words": 50,
+    "minimum_document_words": 100,
+    "sampling": "uniform reservoir sampling of eligible distinct prompts, separately per partition",
+    "development_eligible": 9974,
+    "evaluation_eligible": 89824,
+    "downloaded_shards": [
+      {
+        "path": "plain_text/train/0079.parquet",
+        "rows": 100172,
+        "sha256": "80f15bb3dc64287827248d2a7a999ec986ecf15f07a79ed8c2e2b366e8046ae2"
+      }
+    ],
+    "development_sha256": "d26523951a0acb05641b58606148277e519d0479762f8cd8be3c2c142bbabc66",
+    "evaluation_sha256": "511ed0d756f33df9513b8229f6852443ce74a6c3982dfde79622eec0615dfcfd",
+    "scope": "MDLM-inspired course split; not a claim of exact replication of author preprocessing or ordering"
+  },
+  "creative": {
+    "dataset": "Quest writing_prompts subset",
+    "repository": "https://github.com/IlyaGusev/quest",
+    "source_url": "https://media.githubusercontent.com/media/IlyaGusev/quest/a58b1c5ead3723a6315e2d675e64c5588b5189b2/data/prompts/writing_prompts.jsonl",
+    "source_revision": "a58b1c5ead3723a6315e2d675e64c5588b5189b2",
+    "source_sha256": "4539712628909bfc483f7a9fd98323fb60b2ce80bfb44fd717148c2971b4291e",
+    "source_rows": 200,
+    "evaluation_count": 40,
+    "development_count": 10,
+    "seed": 42,
+    "unique_premises": 199,
+    "adaptation": {
+      "replace_500_word_instruction_templates_with": "Write a complete short story in at most 150 words based on this prompt:",
+      "deduplication": "Normalize premise whitespace/case and strip surrounding quotes; retain first source variant; partition by unique premise"
+    },
+    "scope": "Course adaptation of one source in the creative-writing collection linked by the min-p paper; not the official AlpacaEval instruction set or an exact paper replication.",
+    "license": "Repository Apache-2.0; upstream prompt provenance retained in source repository. See third_party/QUEST_LICENSE.",
+    "evaluation_sha256": "3d7f448a9289d4d92204621c0df2b31cbb3dc3fa574a762bdedcc939b738f07c",
+    "development_sha256": "7e3e7023d9cade495ac63043b89c1d524467b4dbf2fe2028e92b9e5dff6f31be"
+  },
+  "packaged_files": {
+    "creative_test.jsonl": "3d7f448a9289d4d92204621c0df2b31cbb3dc3fa574a762bdedcc939b738f07c",
+    "lm_test.jsonl": "511ed0d756f33df9513b8229f6852443ce74a6c3982dfde79622eec0615dfcfd",
+    "creative_dev.jsonl": "7e3e7023d9cade495ac63043b89c1d524467b4dbf2fe2028e92b9e5dff6f31be",
+    "lm_dev.jsonl": "d26523951a0acb05641b58606148277e519d0479762f8cd8be3c2c142bbabc66"
+  }
+}

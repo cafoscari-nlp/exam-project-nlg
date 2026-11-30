@@ -1,0 +1,27 @@
+{
+  "language_models": [
+    {
+      "name": "distilgpt2",
+      "model": "distilbert/distilgpt2",
+      "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa"
+    },
+    {
+      "name": "gpt2",
+      "model": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+    }
+  ],
+  "generator": {
+    "name": "smollm2",
+    "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "chat": true
+  },
+  "max_new_tokens": 256,
+  "warmups": 10,
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

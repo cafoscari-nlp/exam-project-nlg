@@ -1,0 +1,3 @@
+model,nll_nats_per_token,perplexity,scored_tokens,documents,quick_check
+distilgpt2,3.252557376765439,25.856379941889667,254,2,True
+gpt2,2.8667727119859268,17.580190211863005,254,2,True

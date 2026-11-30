@@ -1,0 +1,32 @@
+{
+  "R000": {
+    "method": "greedy",
+    "prompt_id": "quest-writing-0191",
+    "response": "In the realm of Elvendom, where the skies are painted with hues"
+  },
+  "R001": {
+    "method": "beam",
+    "prompt_id": "quest-writing-0191",
+    "response": "Once upon a time, in a land far, far away, there lived a"
+  },
+  "R002": {
+    "method": "greedy",
+    "prompt_id": "quest-writing-0159",
+    "response": "And then he died. The end.\n\nIn a small, seaside"
+  },
+  "R003": {
+    "method": "nucleus",
+    "prompt_id": "quest-writing-0159",
+    "response": "In the quiet town of Ravenswood, where the air was thick with the"
+  },
+  "R004": {
+    "method": "beam",
+    "prompt_id": "quest-writing-0159",
+    "response": "And then he died. The end."
+  },
+  "R005": {
+    "method": "nucleus",
+    "prompt_id": "quest-writing-0191",
+    "response": "In a world where elves aged by decision instead of time, every choice had"
+  }
+}

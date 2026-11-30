@@ -1,0 +1,1 @@
+8 tests passed. Real CPU/float32 quick run passed for two language models and greedy/beam/three nucleus seeds. Two examples only, 16 new tokens; not full results.
